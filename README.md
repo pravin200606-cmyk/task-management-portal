@@ -64,11 +64,11 @@ To create the database and task table:
    ```bash
    mysql -u root -p
    ```
-   *(Enter password `pra12@vin` when prompted).*
+   *(Enter your MySQL password).*
 
 2. Import or run the `schema.sql` script:
    ```sql
-   SOURCE c:/Users/pravi/OneDrive/Documents/o2h/schema.sql;
+   SOURCE path/to/schema.sql;
    ```
    Alternatively, you can copy-paste and execute the SQL contents below directly in your MySQL editor.
 
@@ -104,7 +104,7 @@ PORT=5000
 DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
-DB_PASSWORD=pra12@vin
+DB_PASSWORD=********
 DB_NAME=project_portal
 ```
 
