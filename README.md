@@ -97,7 +97,7 @@ INSERT INTO tasks (title, description, status) VALUES
 
 ## 2. Environment Variables Configuration
 
-The backend is configured to read database connection details from `.env`. A `.env` file has been created at `./backend/.env` with the following configuration:
+Create a .env file inside the backend directory with the following variables:
 
 ```env
 PORT=5000
